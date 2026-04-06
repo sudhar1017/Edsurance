@@ -1,0 +1,63 @@
+{
+  "project_info": {
+    "project_number": "1063009782612",
+    "project_id": "edsurance-f394b",
+    "storage_bucket": "edsurance-f394b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1063009782612:android:0c0c138f172a8f99de56c1",
+        "android_client_info": {
+          "package_name": "com.tech4.edsurance_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1063009782612-khbq5efsb20opo00o7avostdagdmtijt.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.tech4.edsurance_app",
+            "certificate_hash": "65d30dc9fbcf0665891ab4faaa148945b8e50a13"
+          }
+        },
+        {
+          "client_id": "1063009782612-qub1c0sa9jsdfbl2pklo5qh5apbkrlt7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.tech4.edsurance_app",
+            "certificate_hash": "b32f6adf949c949ff0e8065f866f0566be869778"
+          }
+        },
+        {
+          "client_id": "1063009782612-vlobvfrp697orq6ftmj0lsmb8t9ags8m.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.tech4.edsurance_app",
+            "certificate_hash": "320de4801fe569eb0fd1ceadf2178889178a2702"
+          }
+        },
+        {
+          "client_id": "1063009782612-7ipbfrg9dgnkj8u6di3h7qlopjjb19e0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJOdiQO6hj9CMXCltiKK8pdDBGRf2VZbI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1063009782612-7ipbfrg9dgnkj8u6di3h7qlopjjb19e0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
